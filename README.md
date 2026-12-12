@@ -1,4 +1,4 @@
-# Overheard at Breakfast - TryHackMe Writeup
+# 💻 Overheard at Breakfast - TryHackMe Writeup
 ## 📋 Информация о комнате
 - **Название:** Overheard at Breakfast
 - **Платформа:** TryHackMe
